@@ -1,4 +1,4 @@
-![image](https://github.com/cpeter41/WowCollector/assets/43587287/73cc7308-873a-4277-acea-d7b32da42479)
+![image](https://github.com/cpeter41/WowCollector/assets/43587287/a7dcfdf0-e4e1-4027-ba2a-cb0747576e32)
 
 ## Users Table
 ```
