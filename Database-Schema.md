@@ -5,6 +5,7 @@
 Table users {
   id integer [primary key]
   username varchar
+  email varchar
   hashedPass varchar
   imageId integer
 }
