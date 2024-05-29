@@ -4,8 +4,8 @@
 
 * As an unregistered user, I should be able to sign up for the website by clicking the "Sign Up" button.
   * When I click the "Sign Up" button, a modal appears that contains the signup form
-    * The form has fields for my username, profile image, and password. Below is a "Submit" button.
-    * Clicking the image "field" opens up a selection modal that contains a list of predefined profile images.
+    * The form has fields for my username/email, password, and profile image. Below is a "Submit" button.
+    * The profile image field is a simple selection of predetermined images.
       * A random picture from this list is chosen by default.
     * The submit button should redirect the user to the main page (if form validations pass).
   * When I enter invalid data on the sign-up form:
@@ -39,13 +39,15 @@
 ### View All Achievements
 
 * As a registered OR unregistered user, I can view a list of all achievements that exist in World of Warcraft.
-  * The achievements page has a list on the left containing categories and subcategories of achievements.
-  * If I click on a category, then the subcategories populate below the category in the list.
-    * If I click on a subcategory, then the main section of the page populates with a list of achievements in that subcategory.
+  * The achievements page starts as a grid of cards for each achievement category.
+  * If I click on a category, then the page redirects to the subcategories of said category.
+    * If I click on a subcategory, then the main section of the page populates with:
+      * The full details of a single selected achievement.
+      * A list of achievements in the subcategory.
 
 ### View an Achievement's Details
 
-* Clicking on a single achievement populates the main section with the full details of the achievement.
+* Clicking on a single achievement populates the "full details" section with the achievement.
   * The full details of an achievement include the name, description, category, subcategory, source, and reward (if any).
 
 ### Track an Achievement
@@ -59,6 +61,7 @@
 
 * If I press the Tracker icon on the navbar, a popup sidebar appears.
   * This sidebar contains all of my tracked achievements (as well as mounts.)
+  * Clicking on an achievement will close the modal and populate the main page with the selected subcategory and achievement.
   * This feature is similar to a "cart" on an e-commerce site, except the quantity of an achievement cannot be modified.
 
 ### Modify Tracked Achievements Order
@@ -80,11 +83,13 @@
 
 * As a registered OR unregistered user, I can view a list of all mounts that exist in World of Warcraft.
   * The mounts page has a list on the left containing categories of mounts.
-  * If I click on a category, then the main section of the page populates with a list of mounts in that subcategory.
+  * If I click on a category, then the main section of the page populates with:
+    * A full details section of a single selected mount.
+    * A list of mounts in the selected category.
 
 ### View a Mount's Details
 
-* Clicking on a single mount populates the main section with the full details of the mount.
+* Clicking on a single mount populates the "full details" section with the mount.
   * The full details of an achievement include the name, description, category, and source of the mount.
 
 ### Track a Mount
@@ -98,6 +103,7 @@
 
 * If I press the Tracker icon on the navbar, a popup sidebar appears.
   * This sidebar contains all of my tracked mounts (as well as achievements.)
+  * Clicking on a mount will close the modal and populate the main page with the selected category and mount.
 
 ### Modify Tracked Mounts Order
 
