@@ -26,27 +26,7 @@
   - Tracked achievements can be reordered in list.
 * Tracked achievements can be viewed in a popup sidebar.
 
-## 3. Titles
-
-* If character is being tracked, then users can click "Titles" in the navbar.
-  - Titles page has a list of titles.
-  - Users can select a title to have its details appear in the main window.
-* Title can be "tracked", which adds it to a list of tracked titles for user reference.
-  - Tracked titles can be removed from list.
-  - Tracked titles can be reordered in list.
-* Tracked titles can be viewed in a popup sidebar.
-
-## 4. Heirlooms
-
-* If character is being tracked, then users can click "Heirlooms" in the navbar.
-  - Heirlooms page has a list of heirlooms.
-  - Users can select an heirloom to have its details appear in the main window.
-* Heirloom can be "tracked", which adds it to a list of tracked heirlooms for user reference.
-  - Tracked heirlooms can be removed from list.
-  - Tracked heirlooms can be reordered in list.
-* Tracked heirlooms can be viewed in a popup sidebar.
-
-## 5. Mounts
+## 3. Mounts
 
 * If character is being tracked, then users can click "Mounts" in the middle of the navbar.
   - Mounts page has a selection of mount source categories
@@ -57,6 +37,26 @@
   - Tracked mounts can be removed from list.
   - Tracked mounts can be reordered in list.
 * Tracked mounts can be viewed in a popup sidebar.
+
+## 4. Titles
+
+* If character is being tracked, then users can click "Titles" in the navbar.
+  - Titles page has a list of titles.
+  - Users can select a title to have its details appear in the main window.
+* Title can be "tracked", which adds it to a list of tracked titles for user reference.
+  - Tracked titles can be removed from list.
+  - Tracked titles can be reordered in list.
+* Tracked titles can be viewed in a popup sidebar.
+
+## 5. Heirlooms
+
+* If character is being tracked, then users can click "Heirlooms" in the navbar.
+  - Heirlooms page has a list of heirlooms.
+  - Users can select an heirloom to have its details appear in the main window.
+* Heirloom can be "tracked", which adds it to a list of tracked heirlooms for user reference.
+  - Tracked heirlooms can be removed from list.
+  - Tracked heirlooms can be reordered in list.
+* Tracked heirlooms can be viewed in a popup sidebar.
 
 ## 6. BONUS: Pets
 
