@@ -72,7 +72,7 @@
 * If I press the delete button on an achievement in this list, I am prompted with a modal.
   * The modal asks me if I am sure if I would like to untrack this achievement.
 * I notice a small message on the top of the tracker list telling me that If I hold `SHIFT` while clicking a delete button, I can delete faster.
-  * If I hold shift and click the delete button on an achievement, it is immediately removed from the list without a confirm modal.
+  * If I hold `SHIFT`and click the delete button on an achievement, it is immediately removed from the list without a confirm modal.
 
 ## Mounts
 
@@ -110,4 +110,4 @@
 * If I press the delete button on a mount in this list, I am prompted with a modal.
   * The modal asks me if I am sure if I would like to untrack this mount.
 * I notice a small message on the top of the tracker list telling me that If I hold `SHIFT` while clicking a delete button, I can delete faster.
-  * If I hold shift and click the delete button on a mount, it is immediately removed from the list without a confirm modal.
+  * If I hold `SHIFT`and click the delete button on a mount, it is immediately removed from the list without a confirm modal.
