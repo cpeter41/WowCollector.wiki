@@ -2,12 +2,12 @@
 
 ## Users Table
 
-`Table users {`
-  `id integer [primary key]`
-  `username varchar`
-  `hashedPass varchar`
-  `imageId integer`
-`}`
+Table users {
+  id integer [primary key]
+  username varchar
+  hashedPass varchar
+  imageId integer
+}
 
 The Users table stores user information, which is used for login. Contains the hashed password instead of the actual one. Also has a profile image ID which is selected from a predefined list.
 
