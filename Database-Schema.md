@@ -32,6 +32,7 @@ Table achievements {
   id integer [primary key]
   name varchar
   desc text
+  points integer
 }
 ```
 The Achievements table contains information about every achievement in the game. It has the name of the achievement and its description.
