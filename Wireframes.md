@@ -1,4 +1,6 @@
-## Landing Page
+# Landing Page
+
+## Home Page
 
 ![image](https://github.com/cpeter41/WowCollector/assets/43587287/d49c4498-52eb-4704-982b-6ff554d681a0)
 
