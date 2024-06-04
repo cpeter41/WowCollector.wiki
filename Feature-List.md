@@ -11,7 +11,6 @@
   - Users logged in will see a dedicated Logout button from the profile dropdown in the user management section.
 * Any user, logged in or not, can view a character's collections.
   - Only a logged in user can start tracking a character.
-    - Link structure: `/us/{serverSlug}/{characterName}`
     - Characters not tracked by the site will return a 404
 
 ## 2. Achievements
