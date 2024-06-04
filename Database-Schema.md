@@ -33,6 +33,7 @@ Table achievements {
   name varchar
   desc text
   points integer
+  imgUrl string
 }
 ```
 The Achievements table contains information about every achievement in the game. It has the name of the achievement and its description.
