@@ -1,4 +1,4 @@
-![image](https://github.com/cpeter41/WowCollector/assets/43587287/a7dcfdf0-e4e1-4027-ba2a-cb0747576e32)
+![image](https://github.com/cpeter41/WowCollector/assets/43587287/26652036-e65f-416f-8481-8add39e55ae7)
 
 ## Users Table
 ```
@@ -57,6 +57,7 @@ Table mounts {
   id integer [primary key]
   name varchar
   desc text
+  imgUrl string
 }
 ```
 The Mounts table contains information about every mount in the game. It has the name of the mount and its description.
